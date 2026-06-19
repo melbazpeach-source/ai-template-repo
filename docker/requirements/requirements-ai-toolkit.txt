@@ -5,7 +5,7 @@ httpx==0.25.0
 pydantic==2.4.2
 aiofiles==23.2.1
 typing-extensions==4.8.0
-python-multipart==0.0.6
+python-multipart==0.0.27
 torch>=2.0.0
 torchvision>=0.15.0
 transformers>=4.30.0
@@ -18,7 +18,7 @@ peft>=0.4.0
 datasets>=2.14.0
 wandb>=0.15.0
 tensorboard>=2.13.0
-Pillow>=10.0.0
+Pillow>=12.2.0
 numpy>=1.24.0
 opencv-python-headless>=4.8.0
 tqdm>=4.65.0
